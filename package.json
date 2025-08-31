@@ -1,0 +1,15 @@
+{
+  "name": "my_proj",
+  "version": "1.0.0",
+  "description": "Simple Project for Building API using node ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "shivam-ganguly",
+  "license": "MIT",
+  "dependencies": {
+    "ava": "^6.4.1",
+    "express": "^5.1.0"
+  }
+}
